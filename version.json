@@ -1,18 +1,8 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/chkhlv/split-studio/releases/download/v1.0.2/SplitStudio-Setup-1.0.2.exe",
-  "installer": "https://github.com/chkhlv/split-studio/releases/download/v1.0.2/SplitStudio-Setup-1.0.2.exe",
-  "sha256": "89d9e242efea17b152e6b1b70b6b84c80ebc4d550ee743583028a9ca71e4da41",
-  "size": 137307486,
-  "notes": {
-    "en": "• Drag the divider to make the preview bigger, like in CapCut\n• Cleaner subtitles section: compact Create button, Fine-tune beside Style\n• Choose where your videos are saved when installing\n• From now on, updates install inside the app with one click",
-    "ru": "• Перетащите разделитель, чтобы сделать превью больше, как в CapCut\n• Удобнее раздел субтитров: компактная кнопка «Создать», тонкая настройка рядом со стилем\n• При установке можно выбрать, куда сохранять видео\n• Теперь обновления ставятся прямо в приложении одной кнопкой",
-    "es": "• Arrastra el divisor para agrandar la vista previa, como en CapCut\n• Sección de subtítulos más clara: botón Crear compacto, Ajustes finos junto a Estilo\n• Elige dónde se guardan tus vídeos al instalar\n• Desde ahora, las actualizaciones se instalan dentro de la app con un clic",
-    "pt": "• Arraste o divisor para aumentar a prévia, como no CapCut\n• Seção de legendas mais limpa: botão Criar compacto, Ajuste fino ao lado de Estilo\n• Escolha onde salvar seus vídeos na instalação\n• A partir de agora, as atualizações são instaladas dentro do app com um clique",
-    "fr": "• Faites glisser le séparateur pour agrandir l'aperçu, comme dans CapCut\n• Section sous-titres plus claire : bouton Créer compact, Réglages fins à côté de Style\n• Choisissez où enregistrer vos vidéos à l'installation\n• Désormais, les mises à jour s'installent dans l'appli en un clic",
-    "de": "• Ziehe den Trenner, um die Vorschau zu vergrößern, wie in CapCut\n• Übersichtlicherer Untertitel-Bereich: kompakter Erstellen-Button, Feinabstimmung neben Stil\n• Bei der Installation wählen, wo deine Videos gespeichert werden\n• Ab jetzt werden Updates mit einem Klick direkt in der App installiert",
-    "tr": "• Önizlemeyi büyütmek için ayırıcıyı sürükle, CapCut'taki gibi\n• Daha sade altyazı bölümü: küçük Oluştur düğmesi, Stil'in yanında İnce ayar\n• Kurulumda videoların nereye kaydedileceğini seç\n• Artık güncellemeler uygulamanın içinde tek tıkla yükleniyor",
-    "ar": "• اسحب الفاصل لتكبير المعاينة، كما في CapCut\n• قسم ترجمة أوضح: زر إنشاء أصغر، والضبط الدقيق بجانب النمط\n• اختر مكان حفظ فيديوهاتك أثناء التثبيت\n• من الآن، تُثبَّت التحديثات داخل التطبيق بنقرة واحدة",
-    "zh": "• 拖动分隔条即可放大预览，就像 CapCut\n• 字幕区更清爽：更小的“生成”按钮，微调放在样式旁边\n• 安装时可选择视频保存位置\n• 今后更新只需在应用内点一下即可安装"
-  }
+  "version": "1.0.0",
+  "url": "",
+  "installer": "",
+  "sha256": "",
+  "size": 0,
+  "notes": ""
 }
